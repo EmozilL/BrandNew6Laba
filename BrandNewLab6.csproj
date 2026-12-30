@@ -54,11 +54,11 @@
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Lab6BusinessLogical\Lab6BusinessLogical.csproj">
+    <ProjectReference Include="..\..\..\..\source\repos\Lab6BusinessLogical\Lab6BusinessLogical.csproj">
       <Project>{2170aa0d-68cf-49df-b42a-73cc60970c4d}</Project>
       <Name>Lab6BusinessLogical</Name>
     </ProjectReference>
-    <ProjectReference Include="..\Lab6Model\Lab6Model.csproj">
+    <ProjectReference Include="..\..\..\..\source\repos\Lab6Model\Lab6Model.csproj">
       <Project>{3911a9e6-12d3-4004-ab53-25e9f3a384ed}</Project>
       <Name>Lab6Model</Name>
     </ProjectReference>
