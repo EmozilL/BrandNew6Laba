@@ -1,0 +1,11 @@
+C:\Users\Creator\source\repos\Lab6BusinessLogical\bin\Debug\Lab6BusinessLogical.dll
+C:\Users\Creator\source\repos\Lab6BusinessLogical\bin\Debug\Lab6BusinessLogical.pdb
+C:\Users\Creator\source\repos\Lab6BusinessLogical\bin\Debug\Lab6Model.dll
+C:\Users\Creator\source\repos\Lab6BusinessLogical\bin\Debug\Ninject.dll
+C:\Users\Creator\source\repos\Lab6BusinessLogical\bin\Debug\Lab6Model.pdb
+C:\Users\Creator\source\repos\Lab6BusinessLogical\bin\Debug\Ninject.xml
+C:\Users\Creator\source\repos\Lab6BusinessLogical\obj\Debug\Lab6BusinessLogical.csproj.AssemblyReference.cache
+C:\Users\Creator\source\repos\Lab6BusinessLogical\obj\Debug\Lab6BusinessLogical.csproj.CoreCompileInputs.cache
+C:\Users\Creator\source\repos\Lab6BusinessLogical\obj\Debug\Lab6Busi.E9E08303.Up2Date
+C:\Users\Creator\source\repos\Lab6BusinessLogical\obj\Debug\Lab6BusinessLogical.dll
+C:\Users\Creator\source\repos\Lab6BusinessLogical\obj\Debug\Lab6BusinessLogical.pdb

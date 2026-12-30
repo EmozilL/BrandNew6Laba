@@ -3,6 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\simpleconfigmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\scientist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -37,9 +43,6 @@
       "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\simpleconfigmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -47,9 +50,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\ilogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -59,7 +59,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -68,19 +68,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:30:05.759Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -92,7 +79,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:30:05.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "SimpleConfigModule.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\SimpleConfigModule.cs",
               "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\SimpleConfigModule.cs",
@@ -100,11 +100,12 @@
               "RelativeToolTip": "..\\Lab6BusinessLogical\\SimpleConfigModule.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:47:45.663Z"
+              "WhenOpened": "2026-12-24T16:47:45.663Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 1,
               "Title": "Logic.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\Logic.cs",
               "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\Logic.cs",
@@ -112,11 +113,12 @@
               "RelativeToolTip": "..\\Lab6BusinessLogical\\Logic.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:47:26.864Z"
+              "WhenOpened": "2026-12-24T16:47:26.864Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "ILogic.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\ILogic.cs",
               "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\ILogic.cs",
@@ -128,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "EmployeeService.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\EmployeeService.cs",
               "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\EmployeeService.cs",
@@ -140,7 +142,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "IntermediateEnglishCertificate.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\IntermediateEnglishCertificate.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\IntermediateEnglishCertificate.cs",
@@ -153,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "AcademicDegree.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\AcademicDegree.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\AcademicDegree.cs",
@@ -166,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "EmployeeDecorator.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\EmployeeDecorator.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\EmployeeDecorator.cs",
@@ -179,7 +181,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Scientist.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Scientist.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\Scientist.cs",
@@ -192,7 +194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Manager.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Manager.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\Manager.cs",
@@ -205,7 +207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Engineer.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Engineer.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\Engineer.cs",
@@ -218,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Employee.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\Employee.cs",
@@ -231,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "Gazprombank.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Gazprombank.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\Gazprombank.cs",
@@ -244,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Sberbank.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Sberbank.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\Sberbank.cs",
@@ -257,7 +259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "IEmployeeService.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\IEmployeeService.cs",
               "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\IEmployeeService.cs",
@@ -269,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "IBankService.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\IBankService.cs",
               "RelativeDocumentMoniker": "..\\Lab6Model\\IBankService.cs",

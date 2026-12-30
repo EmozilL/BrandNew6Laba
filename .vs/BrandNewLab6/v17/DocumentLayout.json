@@ -1,55 +1,55 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\",
+  "WorkspaceRootPath": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew6Laba\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\simpleconfigmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\SimpleConfigModule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\scientist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\intermediateenglishcertificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\employeedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4DC45F5E-A5BE-4036-AC37-1D384C4BC053}|BrandNewLab6.csproj|c:\\users\\creator\\source\\repos\\brandnewlab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4DC45F5E-A5BE-4036-AC37-1D384C4BC053}|BrandNewLab6.csproj|C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew6Laba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4DC45F5E-A5BE-4036-AC37-1D384C4BC053}|BrandNewLab6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\engineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\Logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\gazprombank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\ILogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\EmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\sberbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\IntermediateEnglishCertificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3911A9E6-12D3-4004-AB53-25E9F3A384ED}|..\\Lab6Model\\Lab6Model.csproj|c:\\users\\creator\\source\\repos\\lab6model\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\AcademicDegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\EmployeeDecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\Scientist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2170AA0D-68CF-49DF-B42A-73CC60970C4D}|..\\Lab6BusinessLogical\\Lab6BusinessLogical.csproj|c:\\users\\creator\\source\\repos\\lab6businesslogical\\ilogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\Manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\Engineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\Gazprombank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\Sberbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\IEmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Creator\\source\\repos\\Lab6Model\\IBankService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -79,25 +79,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew6Laba\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\BrandNewLab6\\Program.cs",
+              "ToolTip": "C:\\Users\\Creator\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\GitHub\\BrandNew6Laba\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:30:05.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:30:05.759Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "SimpleConfigModule.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\SimpleConfigModule.cs",
-              "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\SimpleConfigModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\SimpleConfigModule.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\SimpleConfigModule.cs",
-              "RelativeToolTip": "..\\Lab6BusinessLogical\\SimpleConfigModule.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\SimpleConfigModule.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T16:47:45.663Z",
@@ -105,182 +104,171 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Logic.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\Logic.cs",
-              "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\Logic.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\Logic.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\Logic.cs",
-              "RelativeToolTip": "..\\Lab6BusinessLogical\\Logic.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\Logic.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:47:26.864Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:47:26.864Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 3,
               "Title": "ILogic.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\ILogic.cs",
-              "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\ILogic.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\ILogic.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\ILogic.cs",
-              "RelativeToolTip": "..\\Lab6BusinessLogical\\ILogic.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\ILogic.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T16:47:10.332Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 4,
               "Title": "EmployeeService.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\EmployeeService.cs",
-              "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\EmployeeService.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\EmployeeService.cs",
-              "RelativeToolTip": "..\\Lab6BusinessLogical\\EmployeeService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\EmployeeService.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAAwCIAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T16:46:48.84Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "IntermediateEnglishCertificate.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\IntermediateEnglishCertificate.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\IntermediateEnglishCertificate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\IntermediateEnglishCertificate.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\IntermediateEnglishCertificate.cs",
-              "RelativeToolTip": "..\\Lab6Model\\IntermediateEnglishCertificate.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\IntermediateEnglishCertificate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:45:45.346Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AcademicDegree.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\AcademicDegree.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\AcademicDegree.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\AcademicDegree.cs",
-              "RelativeToolTip": "..\\Lab6Model\\AcademicDegree.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:45:26.976Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:45:45.346Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "AcademicDegree.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\AcademicDegree.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\AcademicDegree.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\AcademicDegree.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\AcademicDegree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:45:26.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "EmployeeDecorator.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\EmployeeDecorator.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\EmployeeDecorator.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\EmployeeDecorator.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\EmployeeDecorator.cs",
-              "RelativeToolTip": "..\\Lab6Model\\EmployeeDecorator.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\EmployeeDecorator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:45:09.429Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Scientist.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Scientist.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\Scientist.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Scientist.cs",
-              "RelativeToolTip": "..\\Lab6Model\\Scientist.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:44:49.814Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Manager.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Manager.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\Manager.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Manager.cs",
-              "RelativeToolTip": "..\\Lab6Model\\Manager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:44:31.772Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:45:09.429Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "Engineer.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Engineer.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\Engineer.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Engineer.cs",
-              "RelativeToolTip": "..\\Lab6Model\\Engineer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Title": "Scientist.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Scientist.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Scientist.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Scientist.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Scientist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:44:09.644Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Employee.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\Employee.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Employee.cs",
-              "RelativeToolTip": "..\\Lab6Model\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:43:46.373Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:44:49.814Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Gazprombank.cs",
-              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Gazprombank.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\Gazprombank.cs",
-              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Gazprombank.cs",
-              "RelativeToolTip": "..\\Lab6Model\\Gazprombank.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Manager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Manager.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Manager.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:43:28.509Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:44:31.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Engineer.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Engineer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Engineer.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Engineer.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Engineer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:44:09.644Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Employee.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:43:46.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Gazprombank.cs",
+              "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Gazprombank.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Gazprombank.cs",
+              "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Gazprombank.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Gazprombank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T16:43:28.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Sberbank.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Sberbank.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\Sberbank.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Sberbank.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\Sberbank.cs",
-              "RelativeToolTip": "..\\Lab6Model\\Sberbank.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\Sberbank.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:43:09.895Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:43:09.895Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "IEmployeeService.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\IEmployeeService.cs",
-              "RelativeDocumentMoniker": "..\\Lab6BusinessLogical\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\IEmployeeService.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6BusinessLogical\\IEmployeeService.cs",
-              "RelativeToolTip": "..\\Lab6BusinessLogical\\IEmployeeService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6BusinessLogical\\IEmployeeService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-24T16:32:06.039Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "IBankService.cs",
               "DocumentMoniker": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\IBankService.cs",
-              "RelativeDocumentMoniker": "..\\Lab6Model\\IBankService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\Lab6Model\\IBankService.cs",
               "ToolTip": "C:\\Users\\Creator\\source\\repos\\Lab6Model\\IBankService.cs",
-              "RelativeToolTip": "..\\Lab6Model\\IBankService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\Lab6Model\\IBankService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T16:31:30.95Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-24T16:31:30.95Z"
             }
           ]
         },

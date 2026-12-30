@@ -1,0 +1,6 @@
+C:\Users\Creator\source\repos\Lab6Model\bin\Debug\Lab6Model.dll
+C:\Users\Creator\source\repos\Lab6Model\bin\Debug\Lab6Model.pdb
+C:\Users\Creator\source\repos\Lab6Model\obj\Debug\Lab6Model.csproj.AssemblyReference.cache
+C:\Users\Creator\source\repos\Lab6Model\obj\Debug\Lab6Model.csproj.CoreCompileInputs.cache
+C:\Users\Creator\source\repos\Lab6Model\obj\Debug\Lab6Model.dll
+C:\Users\Creator\source\repos\Lab6Model\obj\Debug\Lab6Model.pdb
