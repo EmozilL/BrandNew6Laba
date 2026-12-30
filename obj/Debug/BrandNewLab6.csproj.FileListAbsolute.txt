@@ -1,0 +1,14 @@
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\BrandNewLab6.exe.config
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\BrandNewLab6.exe
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\BrandNewLab6.pdb
+C:\Users\Creator\source\repos\BrandNewLab6\obj\Debug\BrandNewLab6.csproj.AssemblyReference.cache
+C:\Users\Creator\source\repos\BrandNewLab6\obj\Debug\BrandNewLab6.csproj.CoreCompileInputs.cache
+C:\Users\Creator\source\repos\BrandNewLab6\obj\Debug\BrandNewLab6.exe
+C:\Users\Creator\source\repos\BrandNewLab6\obj\Debug\BrandNewLab6.pdb
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\Lab6BusinessLogical.dll
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\Lab6Model.dll
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\Ninject.dll
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\Lab6BusinessLogical.pdb
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\Lab6Model.pdb
+C:\Users\Creator\source\repos\BrandNewLab6\bin\Debug\Ninject.xml
+C:\Users\Creator\source\repos\BrandNewLab6\obj\Debug\BrandNew.16A7FFD7.Up2Date
